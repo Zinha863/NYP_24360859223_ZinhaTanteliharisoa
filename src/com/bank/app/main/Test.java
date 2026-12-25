@@ -13,7 +13,7 @@ public class Test {
 		
 		//Müşteri oluşturmak
 		System.out.println("=== Musteri Olusturuluyor ===");
-		Musteri musteri=bankaService.musteriOlustur("Zinha", "Tanteliharisoa", "zinhaantsaharisoa@gmail.com", 05055357147L);
+		Musteri musteri=bankaService.musteriOlustur("Zinha", "Tanteliharisoa", "zinha@gmail.com", 05055357148L);
 		System.out.println(musteri);
 		
 		// Banka personeli olusturmak
